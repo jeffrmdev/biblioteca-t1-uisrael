@@ -11,7 +11,7 @@ public class Loan {
     private String id;
 
     private String isbn;
-    private String memberId;
+    private String miembroId;
     private String fechaPrestamo;
     private String fechaDevolucionEstimada;
     private String estado;

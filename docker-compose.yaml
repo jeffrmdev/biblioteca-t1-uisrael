@@ -15,22 +15,7 @@ services:
   svc-catalog:
     build: ./svc-catalog
     ports:
-      - '8081:8081'
-    environment:
-      - REDIS_HOST=redis-cache
-      - DB_HOST=postgres
-      - DB_USER=postgres
-      - DB_PASSWORD=postgres
-    depends_on:
-      - redis
-      - postgres
-    networks:
-      - microservices-net
-
-  svc-members:
-    build: ./svc-members
-    ports:
-      - '8082:8082'
+      - '8091:8091'
     environment:
       - REDIS_HOST=redis-cache
       - DB_HOST=postgres
@@ -45,7 +30,22 @@ services:
   svc-loans:
     build: ./svc-loans
     ports:
-      - '8083:8083'
+      - '8092:8092'
+    environment:
+      - REDIS_HOST=redis-cache
+      - DB_HOST=postgres
+      - DB_USER=postgres
+      - DB_PASSWORD=postgres
+    depends_on:
+      - redis
+      - postgres
+    networks:
+      - microservices-net
+
+  svc-members:
+    build: ./svc-members
+    ports:
+      - '8093:8093'
     environment:
       - REDIS_HOST=redis-cache
       - DB_HOST=postgres

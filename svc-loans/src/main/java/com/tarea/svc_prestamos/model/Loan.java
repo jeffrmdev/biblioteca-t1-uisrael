@@ -8,7 +8,6 @@ import lombok.Data;
 @Table(name = "loans")
 public class Loan {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String id;
 
     private String isbn;

@@ -8,7 +8,6 @@ import lombok.Data;
 @Table(name = "catalog")
 public class Catalog {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String isbn;
 
     @Column(nullable = false)

@@ -1,13 +1,13 @@
-package com.tarea.svc_miembros;
+package com.tarea.svc_catalogo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SvcMiembrosApplication {
+public class SvcCatalogApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SvcMiembrosApplication.class, args);
+		SpringApplication.run(SvcCatalogApplication.class, args);
 	}
 
 }

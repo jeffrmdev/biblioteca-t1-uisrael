@@ -1,4 +1,4 @@
-package com.tarea.svc_miembros.model;
+package com.tarea.svc_members.model;
 
 import jakarta.persistence.*;
 import lombok.Data;

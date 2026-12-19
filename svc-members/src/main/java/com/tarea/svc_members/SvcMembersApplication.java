@@ -1,13 +1,13 @@
-package com.tarea.svc_prestamos;
+package com.tarea.svc_members;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SvcPrestamosApplication {
+public class SvcMembersApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SvcPrestamosApplication.class, args);
+		SpringApplication.run(SvcMembersApplication.class, args);
 	}
 
 }

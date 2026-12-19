@@ -1,13 +1,13 @@
-package com.tarea.svc_catalogo;
+package com.tarea.svc_loans;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SvcCatalogoApplication {
+public class SvcLoansApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SvcCatalogoApplication.class, args);
+		SpringApplication.run(SvcLoansApplication.class, args);
 	}
 
 }

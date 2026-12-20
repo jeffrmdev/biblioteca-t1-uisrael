@@ -1,10 +1,10 @@
-package com.tarea.svc_catalogo;
+package com.tarea.svc_catalog;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SvcCatalogApplicationTests {
+class SvcBookApplicationTests {
 
 	@Test
 	void contextLoads() {

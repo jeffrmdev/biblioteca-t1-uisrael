@@ -1,4 +1,4 @@
-package com.tarea.svc_catalogo;
+package com.tarea.svc_catalog;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -5,19 +5,26 @@ import lombok.Data;
 
 @Data
 @Entity
-@Table(name = "loans")
+@Table(name = "members")
 public class Member {
     @Id
+    @Column(name = "id", length = 50)
     private String id;
 
-    @Column(nullable = false)
-    private String nombre;
+    @Column(name = "name", nullable = false, length = 100)
+    private String name;
 
-    @Column(nullable = false)
+    @Column(name = "email", nullable = false, unique = true, length = 150)
     private String email;
 
-    private String tipoMiembro;
-    private String fechaRegistro;
-    private String prestamoActivos;
-    
+    @Enumerated(EnumType.STRING)
+    @Column(name = "member_type", nullable = false, length = 20)
+    private MemberType memberType;
+
+    @Column(name = "date_register", length = 20)
+    private String dateRegister;
+
+    @Column(name = "active_loans_count")
+    private Integer activeLoansCount;
+
 }
